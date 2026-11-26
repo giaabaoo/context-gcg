@@ -2,19 +2,6 @@
 <p align="center"><em>Optimized Suffixes for Context Following</em></p>
 
 <p align="center">
-  <strong>Gia-Bao Dinh Ho</strong><sup>1,2</sup> ·
-  <strong>Sekh Mainul Islam</strong><sup>2</sup> ·
-  <strong>Masahiro Kaneko</strong><sup>1</sup> ·
-  <strong>Timothy Baldwin</strong><sup>1</sup> ·
-  <strong>Isabelle Augenstein</strong><sup>2</sup>
-</p>
-<p align="center">
-  <sup>1</sup>MBZUAI &nbsp;&nbsp; <sup>2</sup>University of Copenhagen
-</p>
-
-<p align="center">
-  <a href="https://arxiv.org/abs/2610.26236"><img src="https://img.shields.io/badge/arXiv-2610.26236-b31b1b.svg" alt="arXiv"></a>
-  <a href="https://context-gcg.github.io/"><img src="https://img.shields.io/badge/project-page-blue.svg" alt="Project page"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/code-Apache%202.0-green.svg" alt="Code licence"></a>
   <a href="data/LICENSE"><img src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-blue.svg" alt="Data licence"></a>
 </p>
@@ -58,8 +45,7 @@ Choosing what to run:
 <p align="center"><img src="assets/gcg_search.gif" width="620" alt="A recorded GCG search"></p>
 
 <p align="center"><em>A recorded run on the Paris item with Mistral-7B. The answer flips at step 9;
-the search keeps going to step 100. More real examples on the
-<a href="https://context-gcg.github.io/">project page</a>.</em></p>
+the search keeps going to step 100.</em></p>
 
 ## Trying out with your own passage
 
@@ -125,17 +111,3 @@ uv venv .venv-judge && uv pip install --python .venv-judge -r requirements-judge
   `--released` removes the search as a source of difference.
 * The method changes which source a model answers from when a passage contradicts it. It does not
   teach a model a fact it does not know.
-
-## Citation
-
-```bibtex
-@misc{ho2026shapingdocumentmodeloptimized,
-      title={Shaping the Document, Not the Model: Optimized Suffixes for Context Following},
-      author={Gia-Bao Dinh Ho and Sekh Mainul Islam and Masahiro Kaneko and Timothy Baldwin and Isabelle Augenstein},
-      year={2026},
-      eprint={2610.26236},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2610.26236},
-}
-```
